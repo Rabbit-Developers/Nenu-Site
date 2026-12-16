@@ -164,7 +164,7 @@ T = {
  'Copyright © 2026 Rabbit Developers. Todos os direitos reservados.': ('Copyright © 2026 Rabbit Developers. All rights reserved.', 'Copyright © 2026 Rabbit Developers. Todos los derechos reservados.'),
 }
 # textos que não se traduzem (nomes, horários, preços iguais)
-KEEP = {'Nenu','Spotify','YouTube Music','Outlook','Notion','Todoist','Pro','R$ 149','R$ 99','GitHub','14:30 – 15:15 · Meet','PT','EN','ES'}
+KEEP = {'Nenu','Instagram','Spotify','YouTube Music','Outlook','Notion','Todoist','Pro','R$ 149','R$ 99','GitHub','14:30 – 15:15 · Meet','PT','EN','ES'}
 LOCALE = {'en': 'en-US', 'es': 'es-ES'}
 HTML_LANG = {'en': 'en', 'es': 'es'}
 
