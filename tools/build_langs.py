@@ -11,6 +11,17 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 # português -> (inglês, espanhol)
 T = {
+ 'A ilha do Nenu mostrando música, agenda, timer, comando de voz e o bom dia com o mascote': ('The Nenu island showing music, calendar, timer, a voice command and the good-morning briefing with the mascot', 'La isla de Nenu mostrando música, agenda, temporizador, un comando de voz y los buenos días con la mascota'),
+ '“Ok Nenu, bom dia”': ('“Ok Nenu, good morning”', '“Ok Nenu, buenos días”'),
+ 'Bom dia!': ('Good morning!', '¡Buenos días!'),
+ 'Notícias': ('News', 'Noticias'),
+ '24° ☀ Ensolarado': ('24° ☀ Sunny', '24° ☀ Soleado'),
+ 'Máx. 28° · sem chuva': ('High 28° · no rain', 'Máx. 28° · sin lluvia'),
+ 'Agenda': ('Calendar', 'Agenda'),
+ '2 reuniões hoje': ('2 meetings today', '2 reuniones hoy'),
+ 'A primeira às 9:30': ('The first at 9:30', 'La primera a las 9:30'),
+ '3 manchetes': ('3 headlines', '3 titulares'),
+ 'Lidas em voz alta': ('Read out loud', 'Leídos en voz alta'),
  'Nenu para Windows': ('Nenu for Windows', 'Nenu para Windows'),
  'Nenu é uma ilha no topo da tela do Windows 10 e 11: música com letra sincronizada, agenda, clima, timers, comandos de voz, IA rápida com tradução, texto da tela e mais. Teste grátis.':
   ('Nenu is an island at the top of your Windows 10 and 11 screen: music with synced lyrics, calendar, weather, timers, voice commands, quick AI with translation, screen text and more. Free trial.',

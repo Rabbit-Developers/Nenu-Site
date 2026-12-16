@@ -138,6 +138,23 @@ main,footer{position:relative;z-index:1}
 .mic{width:2.6em;height:2.6em;border-radius:50%;background:rgba(48,209,88,.18);display:grid;place-items:center;flex:none;animation:pulse 1.4s ease-in-out infinite}
 .mic i{width:1.1em;height:1.1em;border-radius:50%;background:var(--accent)}
 @keyframes pulse{50%{box-shadow:0 0 0 .5em rgba(48,209,88,.12)}}
+.pet{width:2.9em;height:2.9em;flex:none;object-fit:contain;animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-.18em) scale(1.04,.96)}}
+/* bom dia em tela cheia */
+.morning{position:absolute;inset:0;z-index:4;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-bottom:12%;gap:1.1em;
+ background:radial-gradient(90% 80% at 50% 30%,rgba(255,196,90,.22),transparent 60%),rgba(3,8,7,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+ opacity:0;visibility:hidden;transition:opacity .6s,visibility .6s;color:#fff;text-align:center}
+.morning.on{opacity:1;visibility:visible}
+.morning .orb{width:9em;height:9em;object-fit:contain;filter:drop-shadow(0 0 2.2em rgba(48,209,88,.45));transform:scale(.6);transition:transform .8s cubic-bezier(.34,1.56,.5,1)}
+.morning.on .orb{transform:none;animation:bob 2.2s ease-in-out .8s infinite}
+.morning h3{font-size:2.6em;font-weight:700;letter-spacing:-.03em}
+.morning .cards{display:flex;gap:1em}
+.morning .card{min-width:11em;padding:.9em 1.1em;border-radius:1em;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);text-align:left;opacity:0;transform:translateY(.8em);transition:opacity .5s,transform .5s}
+.morning.on .card{opacity:1;transform:none}
+.morning.on .card:nth-child(1){transition-delay:.5s}.morning.on .card:nth-child(2){transition-delay:.7s}.morning.on .card:nth-child(3){transition-delay:.9s}
+.morning .card small{display:block;color:#a1a1aa;font-size:.8em;letter-spacing:.04em;text-transform:uppercase}
+.morning .card b{display:block;font-size:1.15em;font-weight:600;margin-top:.2em}
+.morning .card span{color:#a1a1aa;font-size:.9em}
 .voz{flex:1;text-align:left}.voz small{color:#a1a1aa}.voz b{display:block;font-size:1.15em;font-weight:500}
 
 /* ---------- integrações */
@@ -281,11 +298,14 @@ footer{padding:20px 0 40px}
       <div class="ln" style="width:62%"></div><div class="ln" style="width:44%;background:rgba(10,132,255,.5)"></div><div class="ln" style="width:70%"></div><div class="ln" style="width:30%;background:rgba(48,209,88,.45)"></div><div class="ln" style="width:56%"></div><div class="ln" style="width:48%"></div></div>
      <div class="win win2"><div class="dots"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i></div>
       <div class="ln" style="width:70%"></div><div class="ln" style="width:52%"></div><div class="ln" style="width:64%"></div></div>
-     <div class="island" id="island" role="img" aria-label="The Nenu island showing music, calendar, timer and a voice command">
+     <div class="morning" id="morning" aria-hidden="true"><img class="orb" src="/mascot-happy.png" alt=""><h3>Good morning!</h3>
+      <div class="cards"><div class="card"><small>Weather</small><b>24° ☀ Sunny</b><span>High 28° · no rain</span></div><div class="card"><small>Calendar</small><b>2 meetings today</b><span>The first at 9:30</span></div><div class="card"><small>News</small><b>3 headlines</b><span>Read out loud</span></div></div></div>
+     <div class="island" id="island" role="img" aria-label="The Nenu island showing music, calendar, timer, a voice command and the good-morning briefing with the mascot">
       <div class="st i-idle" data-st="idle"><b>Nenu</b><span id="iclock">09:41</span><span>24° ☀</span></div>
       <div class="st" data-st="music"><div class="cover"></div><div class="mus"><b>Open Window</b><span>Low Moon · Spotify</span><div class="bar"><i></i></div><div class="ctl">⏮ ⏸ ⏭</div></div><div class="lyr">and the radio plays just for us<br><b>leave the window open</b><br>the night comes without asking</div></div>
       <div class="st" data-st="calendar"><div class="evt"><small>In 5 minutes · Google Calendar</small><b>Project meeting</b><span>14:30 – 15:15 · Meet</span></div><span class="join">Join</span></div>
       <div class="st" data-st="timer"><svg class="ring" viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="4"/><circle id="ringArc" cx="20" cy="20" r="16" fill="none" stroke="#ff9f0a" stroke-width="4" stroke-linecap="round" stroke-dasharray="100.5" stroke-dashoffset="30" transform="rotate(-90 20 20)"/></svg><div class="tmr"><b id="tmr">18:24</b><span>Pomodoro · focus 2 of 4</span></div><div class="eq"><i></i><i></i><i></i><i></i></div></div>
+      <div class="st" data-st="hello"><img class="pet" src="/mascot.png" alt=""><div class="voz"><small>Listening…</small><b>“Ok Nenu, good morning”</b></div></div>
       <div class="st" data-st="voice"><div class="mic"><i></i></div><div class="voz"><small>Listening…</small><b>“Ok Nenu, play Coldplay”</b></div></div>
      </div>
      <div class="taskbar"><i></i><i></i><i></i><i></i><i></i><i></i><span class="clock">09:41</span></div>
@@ -426,12 +446,13 @@ requestAnimationFrame(draw);
 const shot=document.getElementById('shot');
 new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&shot.classList.add('on')),{threshold:.1}).observe(shot);
 
-/* a ilha passa pelos estados: parada, música, agenda, timer, voz */
+/* a ilha passa pelos estados: parada, música, agenda, timer, voz e o bom dia em tela cheia com o mascote */
 const isl=document.getElementById('island'),desk=document.getElementById('desk');
-const SIZES={idle:[.24,.046],music:[.62,.15],calendar:[.5,.1],timer:[.42,.088],voice:[.46,.088]};
-const ORDER=['idle','music','calendar','timer','voice'];let k=0;
+const SIZES={idle:[.24,.046],music:[.62,.15],calendar:[.5,.1],timer:[.42,.088],voice:[.46,.088],hello:[.44,.088],morning:[.24,.046]};
+const ORDER=['idle','music','calendar','timer','voice','idle','hello','morning','morning'];let k=0;
 function show(st){const dw=desk.offsetWidth,[w,h]=SIZES[st];isl.style.setProperty('--fs',(dw/64)+'px');isl.style.setProperty('--w',(dw*w)+'px');isl.style.setProperty('--h',(dw*h)+'px');
- isl.classList.toggle('big',st!=='idle');isl.querySelectorAll('.st').forEach(e=>e.classList.toggle('on',e.dataset.st===st))}
+ const mo=document.getElementById('morning');mo.style.fontSize=(dw/64)+'px';mo.classList.toggle('on',st==='morning');
+ isl.classList.toggle('big',st!=='idle'&&st!=='morning');isl.querySelectorAll('.st').forEach(e=>e.classList.toggle('on',e.dataset.st===(st==='morning'?'idle':st)))}
 show('idle');addEventListener('resize',()=>show(ORDER[k]));
 if(!reduce)setInterval(()=>{if(document.hidden)return;k=(k+1)%ORDER.length;show(ORDER[k])},3400);else show('music');
 const clock=()=>{const t=new Date().toLocaleTimeString('en-US',{hour:'2-digit',minute:'2-digit'});document.getElementById('iclock').textContent=t;document.querySelector('.taskbar .clock').textContent=t};clock();setInterval(clock,20000);
