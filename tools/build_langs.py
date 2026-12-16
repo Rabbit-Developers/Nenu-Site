@@ -212,6 +212,8 @@ def build(lang):
     out = out.replace('<html lang="pt-BR">', f'<html lang="{HTML_LANG[lang]}">', 1)
     out = out.replace("toLocaleTimeString('pt-BR'", f"toLocaleTimeString('{LOCALE[lang]}'")
     out = out.replace('data-page-lang="pt"', f'data-page-lang="{lang}"')
+    legal = {'en': ('/en/terms/', '/en/privacy/'), 'es': ('/es/terminos/', '/es/privacidad/')}[lang]
+    out = out.replace('href="/termos/"', f'href="{legal[0]}"').replace('href="/privacidade/"', f'href="{legal[1]}"')
     (ROOT / lang).mkdir(exist_ok=True)
     (ROOT / lang / 'index.html').write_text(out, encoding='utf-8')
     return missing
