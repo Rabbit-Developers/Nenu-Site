@@ -99,6 +99,7 @@ PRIVACY = {
    '- Clima: tu ubicación aproximada se obtiene a partir de tu dirección IP (GeoJS) y el pronóstico viene de Open-Meteo, que recibe las coordenadas o la ciudad.',
    '- Letras de canciones: LRCLIB recibe el título, el artista y el álbum de la canción que suena.',
    '- Cambio de divisas: ExchangeRate-API y AwesomeAPI reciben las monedas consultadas.',
+   '- Mercado: Yahoo Finance recibe las cotizaciones que elegiste y lo que escribas en la búsqueda. Si no responde, Frankfurter y CoinGecko reciben las monedas y criptomonedas consultadas. Esto solo ocurre con la pestaña abierta.',
    '- Noticias de los "buenos días": Google Noticias recibe la solicitud de titulares en el idioma elegido.',
    '- Agenda y tareas: Google Calendar y Outlook reciben la solicitud del enlace de calendario que pegaste; Todoist y Notion reciben las solicitudes hechas con tu token.',
    '- IA rápida, traducción y comandos de voz con IA: el proveedor que elijas (Groq, OpenRouter, Google Gemini o Anthropic) recibe el texto de la pregunta y el contexto necesario, como los recuerdos si la memoria está activada. Con Ollama, todo se queda en tu PC.',
