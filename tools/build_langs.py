@@ -31,7 +31,6 @@ T = {
  'Recursos': ('Features', 'Funciones'),
  'Preços': ('Pricing', 'Precios'),
  'Perguntas': ('FAQ', 'Preguntas'),
- 'Planos': ('Plans', 'Planes'),
  'Baixar teste': ('Download trial', 'Descargar prueba'),
  'Conheça o Nenu, versão de teste': ('Meet Nenu, trial version', 'Conoce Nenu, versión de prueba'),
  'Tudo o que importa,': ('Everything that matters,', 'Todo lo que importa,'),
@@ -103,11 +102,9 @@ T = {
   ('Calculator and live currency converter, quick apps, clipboard, a file tray with Quick Share, downloads by dragging a YouTube or Instagram link, battery for Bluetooth headphones and mice, and the Claude Code mascot. The island hides itself in full-screen games and videos.',
    'Calculadora y conversor de divisas en vivo, apps rápidas, portapapeles, bandeja de archivos con Quick Share, descargas arrastrando un enlace de YouTube o Instagram, batería de auriculares y ratones Bluetooth y la mascota de Claude Code. La isla se oculta sola en juegos y vídeos a pantalla completa.'),
  'Simples, para todo mundo.': ('Simple, for everyone.', 'Simple, para todos.'),
- 'Teste tudo de graça. Se gostar, escolha o plano que': ('Try everything for free. If you like it, pick the plan that', 'Pruébalo todo gratis. Si te gusta, elige el plan que'),
- 'combina com você': ('suits you', 'va contigo'),
- 'Cobrança anual': ('Annual billing', 'Facturación anual'),
- 'Anual': ('Yearly', 'Anual'),
- '2 meses grátis ✨': ('2 months free ✨', '2 meses gratis ✨'),
+ 'Pagamento único': ('One-time payment', 'Pago único'),
+ 'Teste tudo de graça. Se gostar, pague uma vez e': ('Try everything for free. If you like it, pay once and', 'Pruébalo todo gratis. Si te gusta, paga una vez y'),
+ 'é seu para sempre': ('it’s yours forever', 'es tuyo para siempre'),
  'Teste': ('Trial', 'Prueba'),
  'Para conhecer o Nenu sem compromisso.': ('Get to know Nenu, no strings attached.', 'Para conocer Nenu sin compromiso.'),
  'Grátis': ('Free', 'Gratis'),
@@ -117,31 +114,21 @@ T = {
  'Música, agenda, clima e timers': ('Music, calendar, weather and timers', 'Música, agenda, clima y temporizadores'),
  'Comandos de voz no seu PC': ('Voice commands on your PC', 'Comandos de voz en tu PC'),
  'Atualizações durante o teste': ('Updates during the trial', 'Actualizaciones durante la prueba'),
- 'Mais escolhido': ('Most popular', 'Más elegido'),
- 'Para usar todo dia, com tudo o que vier pela frente.': ('For everyday use, with everything that comes next.', 'Para usar a diario, con todo lo que venga.'),
- 'R$ 9,90': ('R$ 9.90', 'R$ 9,90'),
- '/ mês': ('/ month', '/ mes'),
- '/ ano': ('/ year', '/ año'),
- 'equivale a R$ 8,25 por mês': ('about R$ 8.25 a month', 'equivale a R$ 8,25 al mes'),
  'Em breve': ('Coming soon', 'Próximamente'),
  'Tudo do teste, sem prazo': ('Everything in the trial, no time limit', 'Todo lo de la prueba, sin límite de tiempo'),
- 'Novos recursos assim que saem': ('New features as soon as they ship', 'Nuevas funciones en cuanto salen'),
  'Temas e paletas de cor': ('Themes and color palettes', 'Temas y paletas de color'),
- 'Até 2 computadores': ('Up to 2 computers', 'Hasta 2 ordenadores'),
  'Suporte por e-mail': ('Email support', 'Soporte por correo'),
  'Vitalício': ('Lifetime', 'De por vida'),
  'Pague uma vez e use para sempre.': ('Pay once, use it forever.', 'Paga una vez y úsalo para siempre.'),
  'uma vez': ('once', 'una vez'),
  'sem mensalidade': ('no subscription', 'sin mensualidad'),
- 'Tudo do Pro, para sempre': ('Everything in Pro, forever', 'Todo lo de Pro, para siempre'),
  'Atualizações da versão 1.x': ('Updates for version 1.x', 'Actualizaciones de la versión 1.x'),
  'Até 3 computadores': ('Up to 3 computers', 'Hasta 3 ordenadores'),
- 'Suporte prioritário': ('Priority support', 'Soporte prioritario'),
- 'Versão de teste: preços e planos ainda podem mudar.': ('Trial version: prices and plans may still change. Prices in Brazilian reais (R$).', 'Versión de prueba: los precios y planes aún pueden cambiar. Precios en reales brasileños (R$).'),
+ 'Versão de teste: o preço ainda pode mudar.': ('Trial version: the price may still change. Price in Brazilian reais (R$).', 'Versión de prueba: el precio aún puede cambiar. Precio en reales brasileños (R$).'),
  'Antes de baixar.': ('Before you download.', 'Antes de descargar.'),
  'O que acontece quando o teste acaba?': ('What happens when the trial ends?', '¿Qué pasa cuando termina la prueba?'),
- 'O Nenu avisa antes. Depois dos 14 dias, você escolhe um plano para continuar usando. Suas configurações ficam guardadas.':
-  ('Nenu lets you know beforehand. After 14 days, you pick a plan to keep using it. Your settings are kept.', 'Nenu te avisa antes. Después de los 14 días, eliges un plan para seguir usándolo. Tu configuración se guarda.'),
+ 'O Nenu avisa antes. Depois dos 14 dias, você compra a licença vitalícia para continuar usando. Suas configurações ficam guardadas.':
+  ('Nenu lets you know beforehand. After 14 days, you buy the lifetime license to keep using it. Your settings are kept.', 'Nenu te avisa antes. Después de los 14 días, compras la licencia de por vida para seguir usándolo. Tu configuración se guarda.'),
  'Funciona no Windows 10?': ('Does it work on Windows 10?', '¿Funciona en Windows 10?'),
  'Sim. O Nenu roda no Windows 10 e 11 de 64 bits. Não precisa de conta para usar.':
   ('Yes. Nenu runs on 64-bit Windows 10 and 11. No account needed.', 'Sí. Nenu funciona en Windows 10 y 11 de 64 bits. No necesitas una cuenta.'),
@@ -175,7 +162,7 @@ T = {
  'Copyright © 2026 Rabbit Developers. Todos os direitos reservados.': ('Copyright © 2026 Rabbit Developers. All rights reserved.', 'Copyright © 2026 Rabbit Developers. Todos los derechos reservados.'),
 }
 # textos que não se traduzem (nomes, horários, preços iguais)
-KEEP = {'Nenu','Instagram','Spotify','YouTube Music','Outlook','Notion','Todoist','Pro','R$ 149','R$ 99','GitHub','14:30 – 15:15 · Meet','PT','EN','ES'}
+KEEP = {'Nenu','Instagram','Spotify','YouTube Music','Outlook','Notion','Todoist','R$ 149','GitHub','14:30 – 15:15 · Meet','PT','EN','ES'}
 LOCALE = {'en': 'en-US', 'es': 'es-ES'}
 HTML_LANG = {'en': 'en', 'es': 'es'}
 

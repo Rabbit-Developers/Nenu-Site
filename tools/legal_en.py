@@ -1,6 +1,6 @@
 # English text of the Terms of Use and Privacy Policy. Same structure as legal_pt.py.
 
-UPDATED = 'Last updated: December 16, 2026'
+UPDATED = 'Last updated: December 26, 2026'
 NOTE = 'This is a translation. If there is any difference, the Portuguese version prevails.'
 
 TERMS = {
@@ -15,7 +15,7 @@ TERMS = {
    'You must be legally able to accept these Terms. People under 18 may only use Nenu with the permission and supervision of a parent or guardian.',
   ]),
   ('3. License', [
-   'We grant you a personal, limited, non-exclusive and non-transferable license to install and use Nenu on your computers, within the limit of your plan. Nenu is licensed, not sold: the software remains ours.',
+   'We grant you a personal, limited, non-exclusive and non-transferable license to install and use Nenu on your computers, within the limit of your license. Nenu is licensed, not sold: the software remains ours.',
    'You may not:',
    '- sell, rent, sublicense or distribute Nenu or modified copies of it;',
    '- try to get around the trial period, license activation or the computer limit;',
@@ -23,12 +23,11 @@ TERMS = {
    '- use Nenu for illegal activities or in ways that violate other people’s rights.',
   ]),
   ('4. Free trial', [
-   'You can use every feature for free for 14 days, with no credit card. Nenu lets you know before the trial ends. After that, you need to choose a plan to keep using it. Your settings stay saved on your computer.',
+   'You can use every feature for free for 14 days, with no credit card. Nenu lets you know before the trial ends. After that, you need to buy a license to keep using it. Your settings stay saved on your computer.',
   ]),
-  ('5. Paid plans', [
-   'Plans, prices and computer limits are listed on the Nenu website and may change. A price change does not affect a period you have already paid for.',
-   '- Pro (monthly or yearly): all features and updates while the subscription is active, on up to 2 computers. The subscription renews automatically at the end of each period until you cancel. Cancellation applies from the next period.',
-   '- Lifetime (one-time payment): everything in Pro, with no subscription, on up to 3 computers, including updates for version 1.x. Future major versions (2.0 and later) may be sold separately.',
+  ('5. Paid license', [
+   'The Nenu license is a lifetime license: you pay once, with no subscription and no automatic renewal. The price and the computer limit are listed on the Nenu website and may change. A change does not affect a license you have already bought.',
+   'The license gives you every feature on up to 3 computers, including updates for version 1.x. Future major versions (2.0 and later) may be sold separately.',
    'Payments are processed by [PAYMENT PLATFORM]. We do not receive or store your card details. The license is activated with the email address used for the purchase.',
   ]),
   ('6. Right of withdrawal and refunds', [
@@ -48,7 +47,7 @@ TERMS = {
    'AI answers, translations and summaries are generated automatically by the provider you chose and may contain mistakes. Check important information before relying on it. Do not use the answers as medical, legal or financial advice.',
   ]),
   ('10. Updates', [
-   'Nenu checks for updates and may download and install them to fix problems, improve security or add new features. We may change or remove features over time. If we remove an essential feature from an active paid plan, you can ask for a proportional refund.',
+   'Nenu checks for updates and may download and install them to fix problems, improve security or add new features. We may change or remove features over time. If we remove an essential feature from the license you bought, you can ask for a proportional refund.',
   ]),
   ('11. Intellectual property', [
    'The Nenu name, mascot, icon, design and app code belong to Rabbit Developers. Third-party brands mentioned in Nenu or on the website belong to their owners and are used only to indicate compatibility.',
@@ -110,7 +109,7 @@ PRIVACY = {
    '- Downloads from links: the source website (for example YouTube or Instagram) receives the file request.',
   ]),
   ('3. Purchase and license', [
-   'Once paid plans are available, we process your name, purchase email, plan and an identifier for each activated computer, in order to issue the license, enforce the computer limit, provide support and meet tax obligations. Payment is processed by [PAYMENT PLATFORM], and we do not receive your card details.',
+   'Once the paid license is available, we process your name, purchase email, license type and an identifier for each activated computer, in order to issue the license, enforce the computer limit, provide support and meet tax obligations. Payment is processed by [PAYMENT PLATFORM], and we do not receive your card details.',
   ]),
   ('4. Website', [
    'The Nenu website is hosted by Vercel, which logs technical access data such as IP address, browser and pages visited, for security and operation. The website does not use advertising or tracking cookies. Your language choice is saved in your browser (localStorage) and is not sent to us.',

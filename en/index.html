@@ -192,14 +192,8 @@ main,footer{position:relative;z-index:1}
 
 /* ---------- preços */
 .pricing{padding:40px 0 120px}
-.toggle{display:flex;align-items:center;justify-content:center;gap:12px;margin:-20px 0 44px;font-size:16px}
-.sw{width:36px;height:20px;border-radius:999px;background:#27272a;border:1px solid #3f3f46;position:relative;transition:background .2s}
-.sw::after{content:'';position:absolute;top:2px;left:2px;width:14px;height:14px;border-radius:50%;background:#000;transition:transform .25s}
-.sw[aria-checked="true"]{background:#fafafa}
-.sw[aria-checked="true"]::after{transform:translateX(16px)}
-.save{font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;background:#fafafa;color:#000;border-radius:999px;padding:5px 10px}
-.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1040px;margin:0 auto}
-@media(max-width:900px){.plans{grid-template-columns:1fr;max-width:440px}}
+.plans{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:760px;margin:0 auto}
+@media(max-width:720px){.plans{grid-template-columns:1fr;max-width:440px}}
 .plan{position:relative;border:1px solid var(--line);border-radius:16px;padding:28px 24px;display:flex;flex-direction:column;background:#000}
 .plan.hot{border:2px solid var(--accent);box-shadow:0 0 0 6px rgba(var(--glow),.06)}
 .plan .tag{position:absolute;top:-12px;left:24px;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;background:var(--accent);color:#000;border-radius:999px;padding:4px 10px}
@@ -275,7 +269,6 @@ footer{padding:20px 0 40px}
   <nav class="nav" aria-label="Sections"><a href="#recursos">Features</a><a href="#precos">Pricing</a><a href="#perguntas">FAQ</a></nav>
   <div class="top-actions">
    <div class="lang" role="group" aria-label="Language" data-page-lang="en"><a href="/" hreflang="pt-BR">PT</a><a href="/en/" hreflang="en">EN</a><a href="/es/" hreflang="es">ES</a></div>
-   <a class="btn btn-ghost" href="#precos">Plans</a>
    <a class="btn btn-soft" href="https://github.com/Rabbit-Developers2/Nenu-releases/releases/latest">Download trial</a>
   </div>
  </div>
@@ -362,9 +355,8 @@ footer{padding:20px 0 40px}
   <div class="head reveal">
    <small>Pricing</small>
    <h2>Simple, for everyone.</h2>
-   <p>Try everything for free. If you like it, pick the plan that <strong>suits you</strong>.</p>
+   <p>Try everything for free. If you like it, pay once and <strong>it’s yours forever</strong>.</p>
   </div>
-  <div class="toggle reveal"><button class="sw" id="annual" role="switch" aria-checked="false" aria-label="Annual billing"></button><span>Yearly</span><span class="save">2 months free ✨</span></div>
   <div class="plans">
    <div class="plan reveal">
     <h3>Trial</h3><p class="desc">Get to know Nenu, no strings attached.</p>
@@ -373,20 +365,14 @@ footer{padding:20px 0 40px}
     <hr><ul><li>All features unlocked</li><li>Music, calendar, weather and timers</li><li>Voice commands on your PC</li><li>Updates during the trial</li></ul>
    </div>
    <div class="plan hot reveal">
-    <span class="tag">Most popular</span>
-    <h3>Pro</h3><p class="desc">For everyday use, with everything that comes next.</p>
-    <div class="price"><b data-m="R$ 9.90" data-y="R$ 99">R$ 9.90</b><span data-m="/ month" data-y="/ year">/ month</span></div><p class="price-note" data-m="" data-y="about R$ 8.25 a month"></p>
-    <a class="btn btn-white" href="#" aria-disabled="true">Coming soon</a>
-    <hr><ul><li>Everything in the trial, no time limit</li><li>New features as soon as they ship</li><li>Themes and color palettes</li><li>Up to 2 computers</li><li>Email support</li></ul>
-   </div>
-   <div class="plan reveal">
+    <span class="tag">One-time payment</span>
     <h3>Lifetime</h3><p class="desc">Pay once, use it forever.</p>
     <div class="price"><b>R$ 149</b><span>once</span></div><p class="price-note">no subscription</p>
-    <a class="btn btn-outline" href="#" aria-disabled="true">Coming soon</a>
-    <hr><ul><li>Everything in Pro, forever</li><li>Updates for version 1.x</li><li>Up to 3 computers</li><li>Priority support</li></ul>
+    <a class="btn btn-white" href="#" aria-disabled="true">Coming soon</a>
+    <hr><ul><li>Everything in the trial, no time limit</li><li>Updates for version 1.x</li><li>Themes and color palettes</li><li>Up to 3 computers</li><li>Email support</li></ul>
    </div>
   </div>
-  <p class="demo-note">Trial version: prices and plans may still change. Prices in Brazilian reais (R$).</p>
+  <p class="demo-note">Trial version: the price may still change. Price in Brazilian reais (R$).</p>
  </div>
 </section>
 
@@ -394,7 +380,7 @@ footer{padding:20px 0 40px}
  <div class="wrap">
   <div class="head reveal"><small>FAQ</small><h2>Before you download.</h2></div>
   <div class="qs reveal">
-   <details><summary>What happens when the trial ends?</summary><p>Nenu lets you know beforehand. After 14 days, you pick a plan to keep using it. Your settings are kept.</p></details>
+   <details><summary>What happens when the trial ends?</summary><p>Nenu lets you know beforehand. After 14 days, you buy the lifetime license to keep using it. Your settings are kept.</p></details>
    <details><summary>Does it work on Windows 10?</summary><p>Yes. Nenu runs on 64-bit Windows 10 and 11. No account needed.</p></details>
    <details><summary>Does the voice command send my audio to the internet?</summary><p>No. Recognition runs on your computer with Whisper. No audio leaves your PC, and voice mode is off by default.</p></details>
    <details><summary>Do I have to pay to use the quick AI?</summary><p>No. It works with free keys from Groq, OpenRouter or Gemini, or with a model running on your PC. Keys are stored encrypted on your computer only, and if one service doesn’t answer, Nenu tries the next.</p></details>
@@ -483,10 +469,6 @@ document.querySelectorAll('.qs details').forEach(d=>{const sum=d.querySelector('
   ans.animate(opening?{opacity:[0,1],transform:['translateY(-6px)','none']}:{opacity:[1,0]},{duration:opening?420:220,easing:'ease-out'});
   anim.onfinish=()=>{anim=null;if(!opening)d.open=false}})});
 
-/* mensal / anual */
-const sw=document.getElementById('annual');
-sw.addEventListener('click',()=>{const y=sw.getAttribute('aria-checked')!=='true';sw.setAttribute('aria-checked',String(y));
- document.querySelectorAll('[data-m]').forEach(e=>e.textContent=y?e.dataset.y:e.dataset.m)});
 document.querySelectorAll('[aria-disabled="true"]').forEach(a=>a.addEventListener('click',e=>e.preventDefault()));
 
 /* ícones da chamada final, com o brilho da cor de cada módulo */

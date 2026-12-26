@@ -1,6 +1,6 @@
 # Texto en español de los Términos de Uso y la Política de Privacidad. Misma estructura que legal_pt.py.
 
-UPDATED = 'Última actualización: 16 de diciembre de 2026'
+UPDATED = 'Última actualización: 26 de diciembre de 2026'
 NOTE = 'Esta es una traducción. Si hay alguna diferencia, prevalece la versión en portugués.'
 
 TERMS = {
@@ -15,7 +15,7 @@ TERMS = {
    'Debes tener capacidad legal para aceptar estos Términos. Los menores de 18 años solo pueden usar Nenu con permiso y supervisión de sus padres o tutores.',
   ]),
   ('3. Licencia de uso', [
-   'Te concedemos una licencia personal, limitada, no exclusiva e intransferible para instalar y usar Nenu en tus ordenadores, dentro del límite de tu plan. Nenu se licencia, no se vende: el software sigue siendo nuestro.',
+   'Te concedemos una licencia personal, limitada, no exclusiva e intransferible para instalar y usar Nenu en tus ordenadores, dentro del límite de tu licencia. Nenu se licencia, no se vende: el software sigue siendo nuestro.',
    'No puedes:',
    '- vender, alquilar, sublicenciar ni distribuir Nenu o copias modificadas;',
    '- intentar eludir el período de prueba, la activación de la licencia o el límite de ordenadores;',
@@ -23,12 +23,11 @@ TERMS = {
    '- usar Nenu para actividades ilegales o que violen los derechos de otras personas.',
   ]),
   ('4. Prueba gratis', [
-   'Puedes usar todas las funciones gratis durante 14 días, sin tarjeta de crédito. Nenu te avisa antes de que termine la prueba. Después, tendrás que elegir un plan para seguir usándolo. Tu configuración queda guardada en el ordenador.',
+   'Puedes usar todas las funciones gratis durante 14 días, sin tarjeta de crédito. Nenu te avisa antes de que termine la prueba. Después, tendrás que comprar la licencia para seguir usándolo. Tu configuración queda guardada en el ordenador.',
   ]),
-  ('5. Planes de pago', [
-   'Los planes, precios y límites de ordenadores están en el sitio de Nenu y pueden cambiar. Un cambio de precio no afecta al período que ya pagaste.',
-   '- Pro (mensual o anual): todas las funciones y actualizaciones mientras la suscripción esté activa, en hasta 2 ordenadores. La suscripción se renueva automáticamente al final de cada período hasta que la canceles. La cancelación se aplica a partir del período siguiente.',
-   '- De por vida (pago único): todo lo de Pro, sin mensualidad, en hasta 3 ordenadores, con las actualizaciones de la versión 1.x. Las futuras versiones principales (2.0 en adelante) pueden venderse por separado.',
+  ('5. Licencia de pago', [
+   'La licencia de Nenu es de por vida: pagas una vez, sin mensualidad ni renovación automática. El precio y el límite de ordenadores están en el sitio de Nenu y pueden cambiar. Un cambio no afecta a la licencia que ya compraste.',
+   'La licencia da acceso a todas las funciones en hasta 3 ordenadores, con las actualizaciones de la versión 1.x. Las futuras versiones principales (2.0 en adelante) pueden venderse por separado.',
    'Los pagos los procesa [PLATAFORMA DE PAGO]. No recibimos ni guardamos los datos de tu tarjeta. La licencia se activa con el correo usado en la compra.',
   ]),
   ('6. Derecho de desistimiento y reembolso', [
@@ -48,7 +47,7 @@ TERMS = {
    'Las respuestas, traducciones y resúmenes de la IA los genera automáticamente el proveedor que elegiste y pueden contener errores. Comprueba la información importante antes de usarla. No uses las respuestas como consejo médico, legal o financiero.',
   ]),
   ('10. Actualizaciones', [
-   'Nenu busca actualizaciones y puede descargarlas e instalarlas para corregir problemas, mejorar la seguridad o añadir funciones nuevas. Podemos cambiar o quitar funciones con el tiempo. Si quitamos una función esencial de un plan de pago activo, puedes pedir el reembolso proporcional.',
+   'Nenu busca actualizaciones y puede descargarlas e instalarlas para corregir problemas, mejorar la seguridad o añadir funciones nuevas. Podemos cambiar o quitar funciones con el tiempo. Si quitamos una función esencial de la licencia que compraste, puedes pedir el reembolso proporcional.',
   ]),
   ('11. Propiedad intelectual', [
    'El nombre Nenu, la mascota, el icono, el diseño y el código de la aplicación pertenecen a Rabbit Developers. Las marcas de terceros citadas en Nenu o en el sitio pertenecen a sus dueños y se usan solo para indicar compatibilidad.',
@@ -110,7 +109,7 @@ PRIVACY = {
    '- Descargas desde enlaces: el sitio de origen (por ejemplo YouTube o Instagram) recibe la solicitud del archivo.',
   ]),
   ('3. Compra y licencia', [
-   'Cuando los planes de pago estén disponibles, trataremos tu nombre, el correo de la compra, el plan y un identificador de cada ordenador activado, para emitir la licencia, respetar el límite de ordenadores, dar soporte y cumplir obligaciones fiscales. El pago lo procesa [PLATAFORMA DE PAGO], y no recibimos los datos de tu tarjeta.',
+   'Cuando la licencia de pago esté disponible, trataremos tu nombre, el correo de la compra, el tipo de licencia y un identificador de cada ordenador activado, para emitir la licencia, respetar el límite de ordenadores, dar soporte y cumplir obligaciones fiscales. El pago lo procesa [PLATAFORMA DE PAGO], y no recibimos los datos de tu tarjeta.',
   ]),
   ('4. Sitio web', [
    'El sitio de Nenu está alojado en Vercel, que registra datos técnicos de acceso, como dirección IP, navegador y páginas visitadas, por motivos de seguridad y funcionamiento. El sitio no usa cookies de publicidad ni de rastreo. Tu elección de idioma se guarda en tu navegador (localStorage) y no se nos envía.',
